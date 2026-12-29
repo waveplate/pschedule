@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pschedule"
+version = "0.3.0+pybot.1"
+description = "A fork of `schedule` with persistence, per-job I/O redirection, and a hot-reloadable sysfs-like configuration store for persistence and interoperabiity"
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+keywords = []
+authors = [
+  { name = "Waveplate" },
+]
+dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pschedule"]
